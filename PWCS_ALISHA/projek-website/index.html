@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Store - Online Komputer Store</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header id="header">
+        <div class="container">
+            <h3>Online Store</h3>
+        </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <div class="navbar">
+        <div class="container">
+            <a href="index.html" class="active">Home</a>
+            <a href="profile.html">Profile</a>
+            <a href="artikel.html">Article</a>
+
+            <a href="#" class="cart-icon">
+                <i class="fa-solid fa-cart-shopping"></i> 
+                Cart (<span id="cart-count">0</span>)
+            </a>
+        </div>  
+    </div>
+
+    <!-- CONTENT -->
+    <main id="content">
+        <div class="container">
+
+            <!-- BANNER -->
+            <div class="banner-card">
+                <img src="assets-foto/Banner.png"
+                alt="PC Store - Toko Online Komputer">
+            </div>
+
+            <!-- PRODUCTS -->
+            <section class="product">
+
+                <h2>Products Best Seller</h2>
+                <hr>
+
+                <div class="list-products">
+                    <div class="search-container">
+                        <input type="text" id="search-input" placeholder="Cari laptop...">
+                        <button type="button" id="search-button">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            Cari
+                        </button>
+                    </div>
+
+                    <!-- PRODUCT 1 -->
+                    <div class="item-product">
+
+                        <img src="assets-foto/shopping.png" alt="Laptop">
+
+                        <h5>Laptop</h5>
+
+                        <label>Rp. 5.000.000</label>
+
+                        <p>quality laptops affordable prices</p>
+
+                        <!-- DETAIL BUTTON -->
+                        <a href="detail.html">Lihat Detail Produk</a>
+
+                        <!-- CART BUTTON -->
+                        <button class="add-cart"
+                            data-name="Laptop"
+                            data-price="5000000">
+                            Add To Cart
+                        </button>
+
+                    </div>
+
+                    <!-- PRODUCT 2 -->
+                    <div class="item-product">
+
+                        <img src="assets-foto/shopping.png" alt="Laptop">
+
+                        <h5>Laptop</h5>
+
+                        <label>Rp. 5.000.000</label>
+
+                        <p>quality laptops affordable prices.</p>
+
+                        <!-- DETAIL BUTTON -->
+                        <a href="detail.html">View Product Details</a>
+
+                        <!-- CART BUTTON -->
+                        <button class="add-cart" data-name="Laptop" data-price="5000000">
+                            Add To Cart
+                        </button>
+
+                    </div>
+
+                    <!-- PRODUCT 3 -->
+                    <div class="item-product">
+
+                        <img src="assets-foto/shopping.png" alt="Laptop">
+
+                        <h5>Laptop</h5>
+
+                        <label>Rp. 5.000.000</label>
+
+                        <p>quality laptops affordable prices.</p>
+
+                        <!-- DETAIL BUTTON -->
+                        <a href="detail.html">View Product Details</a>
+
+                        <!-- CART BUTTON -->
+                        <button class="add-cart"
+                            data-name="Laptop"
+                            data-price="5000000">
+                            Add To Cart
+                        </button>
+
+                    </div>
+
+                    <!-- PRODUCT 4 -->
+                    <div class="item-product">
+
+                        <img src="assets-foto/shopping.png" alt="Laptop">
+
+                        <h5>Laptop</h5>
+
+                        <label>Rp. 5.000.000</label>
+
+                        <p>quality laptops affordable prices</p>
+
+                        <!-- DETAIL BUTTON -->
+                        <a href="detail.html">View Product Details</a>
+
+                        <!-- CART BUTTON -->
+                        <button class="add-cart"
+                            data-name="Laptop"
+                            data-price="5000000">
+                            Add To Cart
+                        </button>
+
+                    </div>
+
+                    <!-- PRODUCT 5 -->
+                    <div class="item-product">
+
+                        <img src="assets-foto/shopping.png" alt="Laptop">
+
+                        <h5>Laptop</h5>
+
+                        <label>Rp. 5.000.000</label>
+
+                        <p>Laptop berkualitas dengan harga terjangkau.</p>
+
+                        <!-- DETAIL BUTTON -->
+                        <a href="detail.html">Lihat Detail Produk</a>
+
+                        <!-- CART BUTTON -->
+                        <button class="add-cart"
+                            data-name="Laptop"
+                            data-price="5000000">
+                            Masukan ke Keranjang
+                        </button>
+
+                    </div>
+
+                    <!-- PRODUCT 6 -->
+                    <div class="item-product">
+
+                        <img src="assets-foto/shopping.png" alt="Laptop">
+
+                        <h5>Laptop</h5>
+
+                        <label>Rp. 5.000.000</label>
+
+                        <p>Laptop berkualitas dengan harga terjangkau.</p>
+
+                        <!-- DETAIL BUTTON -->
+                        <a href="detail.html">Lihat Detail Produk</a>
+
+                        <!-- CART BUTTON -->
+                        <button class="add-cart"
+                            data-name="Laptop"
+                            data-price="5000000">
+                            Masukan ke Keranjang
+                        </button>
+
+                    </div>
+
+                </div>
+            </section>
+            <!-- SHOPPING CART -->
+            <div class="cart" id="cart">
+                <h2>Keranjang Belanja</h2>
+
+                <div id="cart-items">
+                    <p>Keranjang masih kosong.</p>
+                </div>
+
+                <hr>
+
+                <h3 id="cart-total">
+                    Total: Rp. 0
+                </h3>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+
+        <div class="container footer-container">
+
+            <!-- CONTACT -->
+            <div class="jb">
+                <h2>Buy and Sell Laptop</h2>
+
+                <p>
+                    Garut - Tasikmalaya, Cikunten Singaparna
+                    <br>
+                    Tasikmalaya, Weat Java 46414
+                </p>
+
+                <p>089427890</p>
+                <p>alisha.kn@gmail.com</p>
+            </div>
+
+            <!-- UPDATE -->
+            <div class="update">
+                <h2>Update Available</h2>
+
+                <ul>
+                    <li>Laptop For Gaming</li>
+                    <li>Laptop For College</li>
+                    <li>Laptop For Studying</li>
+                </ul>
+            </div>
+
+            <!-- SOCIAL MEDIA -->
+            <div class="social-icons">
+                <h2>Sosial Media</h2>
+
+                <div class="social-links">
+
+                    <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div class="hak">
+            <p>
+                &copy; 2026 Laptop Buying and Selling in Tasikmalaya. 
+                Affordable Prices. Good Quality.
+            </p>
+        </div>
+
+    </footer>
+
+    <script>
+
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    let buttons = document.querySelectorAll(".add-cart");
+
+    buttons.forEach(function(button) {
+
+        button.addEventListener("click", function() {
+
+            let name = button.dataset.name;
+            let price = Number(button.dataset.price);
+
+            let existing = cart.find(item => item.name === name);
+
+            if (existing) {
+                existing.quantity++;
+            } else {
+                cart.push({
+                    name: name,
+                    price: price,
+                    quantity: 1
+                });
+            }
+
+            showCart();
+
+        });
+
+    });
+
+
+    function showCart() {
+
+        let cartItems = document.getElementById("cart-items");
+
+        let total = 0;
+
+        localStorage.setItem("cart", JSON.stringify(cart));
+
+        let count = 0;
+
+        cart.forEach(function(item) {
+            count += item.quantity;
+        });
+
+        document.getElementById("cart-count").innerText = count;
+
+        cartItems.innerHTML = "";
+
+        if (cart.length === 0) {
+        cartItems.innerHTML = "<p>Keranjang masih kosong.</p>";
+        }
+
+        cart.forEach(function(item, index) {
+
+            let subtotal = item.price * item.quantity;
+
+            total += subtotal;
+
+            cartItems.innerHTML += `
+                <div class="cart-item">
+
+                    <div>
+                        <strong>${item.name}</strong>
+                        <p>Jumlah: ${item.quantity}</p>
+                        <p>Rp. ${subtotal.toLocaleString("id-ID")}</p>
+                    </div>
+
+                    <button class="remove-cart"
+                        onclick="removeItem(${index})">
+                        Hapus
+                    </button>
+
+                </div>
+            `;
+
+        });
+
+        document.getElementById("cart-total").innerText =
+            "Total: Rp. " + total.toLocaleString("id-ID");
+
+    }
+
+
+    function removeItem(index) {
+
+        cart.splice(index, 1);
+
+        showCart();
+
+    }
+
+    let searchInput = document.getElementById("search-input");
+    let searchButton = document.getElementById("search-button");
+
+    function searchProducts() {
+        let keyword = searchInput.value.toLowerCase();
+
+        let products = document.querySelectorAll(".item-product");
+
+        products.forEach(function(product) {
+            let productName = product.querySelector("h5").innerText.toLowerCase();
+
+            if (productName.includes(keyword)) {
+                product.style.display = "";
+            } else {
+                product.style.display = "none";
+            }
+        });
+    }
+
+    searchButton.addEventListener("click", searchProducts);
+
+    searchInput.addEventListener("keyup", function(event) {
+        if (event.key === "Enter") {
+            searchProducts();
+        }
+    });
+
+    showCart();
+
+</script>
+
+</body>
+</html>
